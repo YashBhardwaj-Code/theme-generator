@@ -1,0 +1,8 @@
+/*import google fonts and tailwind to use for styling in App.jsx*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+/*get font for tailwind to use*/
+@theme {
+    --font-inter: "Inter", sans-serif;
+}
